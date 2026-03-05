@@ -16,3 +16,6 @@ Para que un formulario se considere válido, solemos aplicar estas condiciones:
 
 !!! tip "Cómo detener el envío"
     Para evitar que el navegador envíe el formulario cuando detectamos un error, la función vinculada al evento `onsubmit` debe retornar siempre `false`.
+
+## Previsualización de validación
+![Ejemplo de formulario validado](img/formulario.jpg)

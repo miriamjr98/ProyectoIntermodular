@@ -1,0 +1,15 @@
+site_name: Practica 4 Proyecto Intermodular - Manual de JavaScript
+site_author: Miriam Jiménez Ribera
+
+theme:
+  name: 'material'
+
+markdown_extensions:
+  - admonition
+  - pymdownx.details
+
+nav:
+  - Inicio: index.md
+  - Teoría Básica: teoria.md
+  - Eventos JS: eventos.md
+  - Validación: validacion.md
